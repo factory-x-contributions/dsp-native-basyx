@@ -1,5 +1,8 @@
 # BaSyx-Starter-App
 
+> [!IMPORTANT]
+> **This repository is archived.** It will receive no further development or maintenance. Interested parties are invited to fork the repository and continue the work independently.
+
 ## Introduction
 
 This repository contains a DSP-native variant of the Eclipse BaSyx Asset Administration Shell (AAS) system, built on the Spring Boot framework. It integrates the Dataspace Protocol (DSP) library along with selected components from the [Eclipse BaSyx framework](https://mvnrepository.com/artifact/org.eclipse.digitaltwin.basyx), enabling seamless interoperability within dataspace environments.
